@@ -110,7 +110,7 @@ rbnx validate .
 # In a deployment manifest (e.g. robot-inspire-rh56/robonix_manifest.yaml):
 #   primitive:
 #     - name: inspire_hand
-#       url: https://github.com/HustWolfzzb/primitive-inspire-rh56-hand-rbnx
+#       url: https://github.com/syswonder/primitive-inspire-rh56-hand-rbnx
 #       branch: main
 
 # Standalone single-package run against an already-running atlas (rbnx boot
